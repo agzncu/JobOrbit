@@ -1,0 +1,20 @@
+{
+  "name": "resume-optimizer-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --outDir ../workbench/resume-studio --emptyOutDir",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "3.5.31"
+  },
+  "devDependencies": {
+    "@types/node": "25.5.0",
+    "@vitejs/plugin-vue": "6.0.5",
+    "typescript": "6.0.2",
+    "vite": "8.0.2"
+  }
+}

@@ -1,0 +1,2 @@
+RecruitOps 8010 public build uses the built-in compact engine only.
+No external browser-engine scripts are included. See resources/desktop-runtime/app/LICENSE.

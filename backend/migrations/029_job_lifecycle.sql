@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS job_lifecycle_batches (
+ id VARCHAR(64) PRIMARY KEY, source VARCHAR(255) NOT NULL, scope VARCHAR(255) NOT NULL,
+ run_id VARCHAR(255) NOT NULL, observed_at VARCHAR(40) NOT NULL,
+ status VARCHAR(20) NOT NULL, count INTEGER NOT NULL, details JSON NOT NULL
+);
+CREATE TABLE IF NOT EXISTS job_lifecycle_sources (
+ id VARCHAR(64) PRIMARY KEY, source VARCHAR(255) NOT NULL, scope VARCHAR(255) NOT NULL,
+ job_id VARCHAR(128) NOT NULL, missing INTEGER NOT NULL, reason VARCHAR(40), observed_at VARCHAR(40) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS job_lifecycle_attempts (
+ id VARCHAR(64) PRIMARY KEY, batch_id VARCHAR(64) NOT NULL,
+ received_at VARCHAR(40) NOT NULL, details JSON NOT NULL
+);

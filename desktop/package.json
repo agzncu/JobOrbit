@@ -1,0 +1,22 @@
+{
+  "name": "joborbit-desktop",
+  "version": "0.0.1",
+  "private": true,
+  "description": "JobOrbit Windows desktop shell",
+  "author": "RecruitOps contributors",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/policy.test.cjs",
+    "bundle": "node packaging/bundle.cjs"
+  },
+  "dependencies": {
+    "ws": "8.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.0",
+    "electron": "44.4.0",
+    "typescript": "5.9.3",
+    "@electron/asar": "3.4.1"
+  }
+}

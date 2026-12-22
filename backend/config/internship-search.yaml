@@ -1,0 +1,10 @@
+id: bytedance
+company: 字节跳动
+adapter: bytedance
+recruit_types: [intern]
+rate_limit_rps: 0.5
+compliance:
+  checked_on: 2026-11-21
+  robots: runtime RobotsPolicy guard required
+  terms: public anonymous campus listing
+  notes: user-initiated internship search

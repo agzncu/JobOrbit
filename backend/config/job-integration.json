@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "original_collectors": "preserve",
+  "jobradar_snapshot_import": true,
+  "jobradar_live_crawl": false,
+  "disabled_duplicate_scopes": [],
+  "unverified_source_action": "preserve_existing_no_new_live_crawl",
+  "note": "本轮仅启用离线适配入口；未经企业、租户、网址和招聘范围逐项确认不禁用任何原采集器。"
+}

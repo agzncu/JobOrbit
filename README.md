@@ -4,7 +4,7 @@
 
 ![JobOrbit v0.0.1 · Windows x64](docs/images/build.svg) ![Electron · PostgreSQL](docs/images/stack.svg)
 
-**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题)
+**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题) · [源码结构](#源码结构)
 
 ![实习工作台，按产品实习简历查看北京、广州和深圳的历史岗位快照](docs/images/internships.png)
 
@@ -213,6 +213,20 @@ RecruitOps-Desktop-Preview.exe
 - 关闭窗口会收至托盘。要完全退出，请等当前任务结束后在系统托盘选择 **退出**，待程序关闭后再备份整个 `.data`。
 - 旧实例迁移尚未验证。请保留旧目录和完整备份，在新的空目录中试用。分享软件时只发送原始 ZIP。公开反馈前，请隐藏简历、密钥、邮箱、登录信息和本机路径。
 
+## 源码结构
+
+主工作台和「我的简历」共用一套 FastAPI 后端。前者使用原生 JavaScript，后者使用 Vue 3 和 TypeScript，通过同源页面嵌入工作台。
+
+| 目录 | 内容 |
+| --- | --- |
+| [backend](backend/) | FastAPI 接口、实习与秋招采集、岗位匹配、简历分析、数据库迁移 |
+| [frontend](frontend/) | [主工作台](frontend/workbench/) 和 [简历工作台](frontend/resume/src/) |
+| [desktop](desktop/) | Electron 桌面窗口、招聘浏览器、填表和打包资源 |
+| [docs](docs/) | 架构图、模块索引、开发指南与产品截图 |
+| [scripts](scripts/) | 安装、预览、构建和 Windows 打包入口 |
+
+[技术架构与模块索引](docs/architecture.md) · [本地开发与测试](docs/development.md) · [更新日志](CHANGELOG.md)
+
 ## 项目来源与致谢
 
 JobOrbit 基于 [@849879772 的 RecruitOps 秋招工作台](https://github.com/849879772/recruitops-agent) v0.1.7 开发。感谢原作者以及 [JobRadar](https://github.com/lijiaqi-AI-Product-Manager/job_radar) 项目贡献者。
@@ -239,6 +253,6 @@ JobOrbit 基于 [@849879772 的 RecruitOps 秋招工作台](https://github.com/8
 
 ### 版本与许可
 
-本仓库提供 Windows 桌面便携版、使用说明和配图。实习首图采用历史岗位数据，匹配结果基于示例简历。已在 Windows 11 本机验证空库启动和重启，全新电脑及真实联网业务尚未完成端到端验证。
+本仓库提供 前后端与桌面客户端源码、开发文档及 Windows 便携版。实习首图采用历史岗位数据，匹配结果基于示例简历。已在 Windows 11 本机验证空库启动和重启，全新电脑及真实联网业务尚未完成端到端验证。
 
 应用的 MIT 许可和版权声明见包内 `resources/desktop-runtime/app/LICENSE`。离线城市数据的来源和许可见 `resources/desktop-runtime/app/packages/internships/data/`。其他组件的许可见包内对应文件。

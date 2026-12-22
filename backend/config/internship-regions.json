@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "aliases": {
+    "北京": [
+      "Beijing"
+    ],
+    "上海": [
+      "Shanghai"
+    ],
+    "广州": [
+      "Guangzhou"
+    ],
+    "深圳": [
+      "Shenzhen"
+    ],
+    "杭州": [
+      "Hangzhou"
+    ]
+  },
+  "note": "城市中心直线距离500公里；坐标来源及缺失覆盖见 packages/internships/data/COORDINATES.md。",
+  "radius_km": 500
+}

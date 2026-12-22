@@ -4,7 +4,7 @@
 
 ![JobOrbit v0.0.1 · Windows x64](docs/images/build.svg) ![Electron · PostgreSQL](docs/images/stack.svg)
 
-**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题) · [源码结构](#源码结构)
+**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题) · [源码结构](#源码结构)
 
 ![实习工作台，按产品实习简历查看北京、广州和深圳的历史岗位快照](docs/images/internships.png)
 
@@ -55,9 +55,9 @@ JobOrbit 沿用 OfferBiu 校招入口和企业官网抓取流程，并接入 **[
 
 ### 1. 下载桌面版
 
-**[直接下载 JobOrbit 桌面版 · Windows x64 · 728 MiB](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)**
+**[直接下载 JobOrbit 桌面版 · Windows x64 · 728 MiB](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip)**
 
-当前版本为 `v0.0.1`。也可以打开 [GitHub Releases](https://github.com/agzncu/JobOrbit/releases/tag/untagged-e8346e29f2564317147c)，在 **Assets** 中选择 `JobOrbit-v0.0.1-Windows-x64.zip`。
+当前版本为 `v0.0.1`。也可以打开 [GitHub Releases](https://github.com/agzncu/JobOrbit/releases/tag/v0.0.1)，在 **Assets** 中选择 `JobOrbit-v0.0.1-Windows-x64.zip`。
 
 浏览器显示下载完成后，下载文件夹里会出现一个约 **728 MiB 的 ZIP 文件**。无需下载 `Source code` 或单独打开 `.sha256.txt`。
 
@@ -83,7 +83,7 @@ if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
 - **校验失败**　请勿运行，重新下载后再核对。
 - **未找到文件**　检查所在文件夹和文件名。重复下载时，浏览器可能在文件名后添加 `(1)`。
 
-本版 EXE 未签名。SHA-256 用于核对文件内容，不能代替发布者签名。也可下载 [SHA-256 校验文件](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip.sha256.txt) 手动比对。
+本版 EXE 未签名。SHA-256 用于核对文件内容，不能代替发布者签名。也可下载 [SHA-256 校验文件](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip.sha256.txt) 手动比对。
 
 ### 3. 完整解压
 

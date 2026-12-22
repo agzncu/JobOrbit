@@ -2,9 +2,9 @@
 
 > 优化简历，匹配实习与秋招岗位，定时更新岗位库，跟进投递、笔试和面试。
 
-![JobOrbit v0.0.1 · Windows x64 · Portable](docs/images/build.svg) ![Electron · FastAPI · PostgreSQL](docs/images/stack.svg)
+![JobOrbit v0.0.1 · Windows x64](docs/images/build.svg) ![Electron · PostgreSQL](docs/images/stack.svg)
 
-**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题)
+**[下载桌面版](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)** · [下载与启动](#下载与启动) · [第一次使用](#第一次使用) · [常见问题](#常见问题)
 
 ![实习工作台，按产品实习简历查看北京、广州和深圳的历史岗位快照](docs/images/internships.png)
 
@@ -55,23 +55,35 @@ JobOrbit 沿用 OfferBiu 校招入口和企业官网抓取流程，并接入 **[
 
 ### 1. 下载桌面版
 
-**[直接下载 JobOrbit 桌面版 · Windows x64 · 728 MiB](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip)**
+**[直接下载 JobOrbit 桌面版 · Windows x64 · 728 MiB](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip)**
 
-当前版本为 `v0.0.1`。也可前往 [GitHub Releases](https://github.com/agzncu/JobOrbit/releases/tag/v0.0.1)，在 **Assets** 中选择 `JobOrbit-v0.0.1-Windows-x64.zip`。请保留完整 ZIP，页面自动生成的 `Source code` 不含桌面程序。
+当前版本为 `v0.0.1`。也可以打开 [GitHub Releases](https://github.com/agzncu/JobOrbit/releases/tag/untagged-e8346e29f2564317147c)，在 **Assets** 中选择 `JobOrbit-v0.0.1-Windows-x64.zip`。
 
-### 2. 核对下载文件
+浏览器显示下载完成后，下载文件夹里会出现一个约 **728 MiB 的 ZIP 文件**。无需下载 `Source code` 或单独打开 `.sha256.txt`。
 
-在下载目录打开 PowerShell，运行下面的命令。把输出与下方 SHA-256 或[校验文件](https://github.com/agzncu/JobOrbit/releases/download/v0.0.1/JobOrbit-v0.0.1-Windows-x64.zip.sha256.txt)比对。
+### 2. 核对下载文件（可选）
+
+下载完成后、解压前，可以用 SHA-256 确认压缩包与发布的原文件一致。**下载中断后续传、解压报错或怀疑文件损坏时，建议先核对。**
+
+在文件资源管理器中打开 ZIP 所在的文件夹，点击地址栏，输入 `powershell` 并按回车。复制下面整段命令，粘贴到窗口中运行。
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath .\JobOrbit-v0.0.1-Windows-x64.zip).Hash
+$file = '.\JobOrbit-v0.0.1-Windows-x64.zip'
+$expected = '4152627647D98CB39E9C13645B853281F83278BDF2245C69F11B3C4EDDDBD5B5'
+if (-not (Test-Path -LiteralPath $file -PathType Leaf)) {
+    '未找到文件，请检查下载目录和 ZIP 文件名。'
+} elseif ((Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash -eq $expected) {
+    '校验通过，文件与发布包一致，可以解压。'
+} else {
+    '校验失败，请勿解压或运行，请重新下载。'
+}
 ```
 
-```text
-4152627647D98CB39E9C13645B853281F83278BDF2245C69F11B3C4EDDDBD5B5
-```
+- **校验通过**　文件与发布包一致，继续第 3 步。命令不会自动解压或启动程序。
+- **校验失败**　请勿运行，重新下载后再核对。
+- **未找到文件**　检查所在文件夹和文件名。重复下载时，浏览器可能在文件名后添加 `(1)`。
 
-本版 EXE 未签名。如果校验值不一致，请勿运行。请从上方发布页重新下载。
+本版 EXE 未签名。SHA-256 用于核对文件内容，不能代替发布者签名。也可下载 [SHA-256 校验文件](https://github.com/agzncu/JobOrbit/releases/download/untagged-e8346e29f2564317147c/JobOrbit-v0.0.1-Windows-x64.zip.sha256.txt) 手动比对。
 
 ### 3. 完整解压
 
